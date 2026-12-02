@@ -34,3 +34,4 @@ Allow: /
 
 # Sitemap definition
 Sitemap: https://lab.gkismet.com/sitemap.xml
+Sitemap: https://lab.gkismet.com/antivpn/sitemap.xml
