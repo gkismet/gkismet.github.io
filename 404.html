@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+         background: #f8fafc; color: #111827; }
+  main { max-width: 34rem; padding: 2rem 1.25rem; text-align: center; }
+  .code { font-size: 4rem; font-weight: 700; letter-spacing: -.02em; margin: 0; color: #f97316; }
+  h1 { font-size: 1.4rem; margin: .5rem 0 1rem; }
+  p { line-height: 1.7; margin: 0 0 1.5rem; color: #4b5563; }
+  .links { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
+  a.btn { display: inline-block; padding: .65rem 1.1rem; border-radius: .6rem; text-decoration: none;
+          font-weight: 600; border: 1px solid #d1d5db; color: inherit; }
+  a.btn.primary { background: #111827; color: #fff; border-color: #111827; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0b1220; color: #f3f4f6; }
+    p { color: #9ca3af; }
+    a.btn { border-color: #374151; }
+    a.btn.primary { background: #f3f4f6; color: #111827; border-color: #f3f4f6; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="code">404</p>
+  <h1 id="t">Page not found</h1>
+  <p id="d">The page you were looking for has moved or no longer exists.</p>
+  <div class="links" id="l">
+    <a class="btn primary" href="/">Go to the home page</a>
+  </div>
+</main>
+<script>
+  // Visitors who landed under /antivpn/ get Chinese text and links back into that site.
+  if (location.pathname.indexOf('/antivpn') === 0) {
+    document.documentElement.lang = 'zh-CN';
+    document.title = '页面不存在';
+    document.getElementById('t').textContent = '这个页面不存在';
+    document.getElementById('d').textContent = '链接可能写错了，或者页面已经改名。可以从下面几个入口继续看。';
+    document.getElementById('l').innerHTML =
+      '<a class="btn primary" href="/antivpn/">AntiVPN 首页</a>' +
+      '<a class="btn" href="/antivpn/guide.html">部署教程</a>' +
+      '<a class="btn" href="/antivpn/novixlink-stock.html">NovixLink 库存</a>' +
+      '<a class="btn" href="/antivpn/faq.html">常见问题</a>';
+  }
+</script>
+</body>
+</html>
