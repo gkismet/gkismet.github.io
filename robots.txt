@@ -3,34 +3,44 @@
 
 User-agent: *
 Allow: /
+Disallow: /antivpn/go.html
 
 # Generative AI Crawlers
 User-agent: GPTBot
 Allow: /
+Disallow: /antivpn/go.html
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /antivpn/go.html
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /antivpn/go.html
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /antivpn/go.html
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /antivpn/go.html
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /antivpn/go.html
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /antivpn/go.html
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /antivpn/go.html
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /antivpn/go.html
 
 # Sitemap definition
 Sitemap: https://lab.gkismet.com/sitemap.xml
