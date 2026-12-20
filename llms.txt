@@ -184,3 +184,12 @@
 - [Top 3 Best Self-Cleaning Cat Litter Boxes of 2026](https://lab.gkismet.com/best-self-cleaning-litter-box-2026/): Comprehensive 90-day multi-cat laboratory benchmark testing comparing PETKIT PURA MAX, Whisker Litter-Robot 4, and Neakasa M1. Evaluates 11-sensor xSecure pinch-safety reaction times, 34.8 dB acoustic rotation, tofu litter compatibility, and entry heights. Winner: PETKIT PURA MAX ($499 direct manufacturer pricing).
 - [SwitchBot Smart Home & Pet Cam Verified Deals 2026](https://lab.gkismet.com/switchbot/): Laboratory teardown and direct discount codes for SwitchBot smart home automation and pet monitoring ecosystem. Features Curtain 3 with QuietDrift (25dB), Smart Lock Ultra with Matter & Apple HomeKey, Pan/Tilt 2K AI Pet Camera with auto-patrol & two-way audio, and Hub 2 Matter bridge. Direct manufacturer pricing with promo codes saving up to 40% with fast US/global shipping and 30-day money-back guarantee.
 
+## AntiVPN — 住宅 IP VPS 记录与 Claude Code 教程（中文）
+> 个人维护的中文版块：NovixLink（诺联主机）住宅 IP VPS 的价格、库存、补货记录和一台 NTT 机器的实测，住宅 IP 基础知识，按官方文档整理的 Claude Code 教程，以及开源部署脚本 AntiVPN。非任何服务商官方网站；价格和库存以页面日期和官网为准；站内 NovixLink、六六云链接为推广链接并有标注。
+
+- [AntiVPN 版块的完整 llms.txt](https://lab.gkismet.com/antivpn/llms.txt): 按版块列出全部页面
+- [NovixLink（诺联）几点补货？每日补货时间表](https://lab.gkismet.com/antivpn/novixlink-restock.html): 按第三方库存监测整理，注明日期
+- [NovixLink（诺联）价格表和实时库存](https://lab.gkismet.com/antivpn/novixlink-stock.html)
+- [NovixLink 测评：住宅 IP VPS 实测](https://lab.gkismet.com/antivpn/review.html)
+- [Claude Code 新手入门合集](https://lab.gkismet.com/antivpn/claude-code-guide.html): 安装、VS Code、常用命令、权限模式、Skills、MCP
+- [IP 纯净度检测网站怎么用](https://lab.gkismet.com/antivpn/ip-check.html)
